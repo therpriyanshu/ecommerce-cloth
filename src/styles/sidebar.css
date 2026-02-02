@@ -1,0 +1,129 @@
+.sidebar {
+  width: 260px;
+  padding: 25px;
+  background: #fff;
+  border-right: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section h4 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.size-box {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.size-box button {
+  width: 35px;
+  height: 32px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.size-box button.active {
+  background: black;
+  color: white;
+}
+
+.color-box {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.selected {
+  border: 2px solid black;
+}
+
+.red {
+  background: red;
+}
+.orange {
+  background: orange;
+}
+.yellow {
+  background: gold;
+}
+.green {
+  background: limegreen;
+}
+.cyan {
+  background: cyan;
+}
+.blue {
+  background: royalblue;
+}
+.purple {
+  background: purple;
+}
+.pink {
+  background: hotpink;
+}
+
+.price-list p {
+  font-size: 13px;
+  cursor: pointer;
+  margin: 6px 0;
+  color: #555;
+}
+
+.active-price {
+  font-weight: bold;
+  color: black;
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.dropdown-items p {
+  font-size: 13px;
+  margin: 6px 0;
+  color: #777;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  font-size: 12px;
+  color: #555;
+}
+.clear-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+  margin-top: 15px;
+}
